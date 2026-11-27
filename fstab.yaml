@@ -1,6 +1,6 @@
 mountpoints:
   /:
-    url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/aemsitestrial/aem-boilerplate-frescopa/main"
+    url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/rajeev041289-gif/rajeevp041289/main"
     type: "markup"
     suffix: ".html"
 folders:
