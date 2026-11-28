@@ -1,20 +1,20 @@
 {
   "mappings": [
-    "/content/2026/48/rajeevp041289/:/",
-    "/content/2026/48/rajeevp041289/en/:/",
-    "/content/2026/48/rajeevp041289/en/locations/locationslist:/locations.json",
-    "/content/2026/48/rajeevp041289/es:/es",
-    "/content/2026/48/rajeevp041289/es/:/es/",
-    "/content/2026/48/rajeevp041289/fr:/fr",
-    "/content/2026/48/rajeevp041289/fr/:/fr/",
-    "/content/2026/48/rajeevp041289/jp:/jp",
-    "/content/2026/48/rajeevp041289/jp/:/jp/",
-    "/content/2026/48/rajeevp041289/configuration:/.helix/config.json",
-    "/content/2026/48/rajeevp041289/headers:/.helix/headers.json"
+    "/content/2026/48/nimblejaguar10256/:/",
+    "/content/2026/48/nimblejaguar10256/en/:/",
+    "/content/2026/48/nimblejaguar10256/en/locations/locationslist:/locations.json",
+    "/content/2026/48/nimblejaguar10256/es:/es",
+    "/content/2026/48/nimblejaguar10256/es/:/es/",
+    "/content/2026/48/nimblejaguar10256/fr:/fr",
+    "/content/2026/48/nimblejaguar10256/fr/:/fr/",
+    "/content/2026/48/nimblejaguar10256/jp:/jp",
+    "/content/2026/48/nimblejaguar10256/jp/:/jp/",
+    "/content/2026/48/nimblejaguar10256/configuration:/.helix/config.json",
+    "/content/2026/48/nimblejaguar10256/headers:/.helix/headers.json"
   ],
   "includes": [
-    "/content/2026/48/rajeevp041289/",
-    "/content/dam/2026/48/rajeevp041289/",
+    "/content/2026/48/nimblejaguar10256/",
+    "/content/dam/2026/48/nimblejaguar10256/",
     "/content/dam/formsanddocuments/",
     "/content/forms/af/"
   ]
